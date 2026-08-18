@@ -1,0 +1,26 @@
+{
+  "presets": [
+    {
+      "id": "ultra-low",
+      "name": "Ultra Low Graphics",
+      "author": "Saw",
+      "description": "Max FPS on potato PCs. Turns off shadows, lighting, and high-res textures.",
+      "flags": [
+        { "name": "FFlagDebugGraphicsPreferD3D11", "value": "true" },
+        { "name": "DFIntDebugDynamicRenderKiloPixels", "value": "37" },
+        { "name": "FIntCameraFarZPlane", "value": "80" }
+      ]
+    },
+    {
+      "id": "high-quality",
+      "name": "High Quality Visuals",
+      "author": "Community",
+      "description": "Sharper textures, higher render distance, and 4K resolution.",
+      "flags": [
+        { "name": "DFIntDebugDynamicRenderKiloPixels", "value": "8294" },
+        { "name": "FIntCameraFarZPlane", "value": "1000" },
+        { "name": "FIntDebugForceMSAASamples", "value": "8" }
+      ]
+    }
+  ]
+}
